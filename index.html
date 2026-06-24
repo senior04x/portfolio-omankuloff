@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>OMANKULOFF — Premium Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-text">OMANKULOFF.</div>
+    </div>
+
+    <!-- 3D Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- UI Overlay Layer -->
+    <div class="ui-layer">
+        
+        <!-- Mobile Header (Visible only on mobile) -->
+        <header class="mobile-header">
+            <div class="logo">OMANKULOFF</div>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Navigation (Sidebar on Desktop, Fullscreen on Mobile) -->
+        <nav class="nav-container">
+            <div class="logo desktop-only">OMANKULOFF</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-item active" data-i18n="nav.home">Bosh sahifa</a></li>
+                <li><a href="#about" class="nav-item" data-i18n="nav.about">Haqimda</a></li>
+                <li><a href="#services" class="nav-item" data-i18n="nav.services">Xizmatlar</a></li>
+                <li><a href="#works" class="nav-item" data-i18n="nav.works">Portfolio</a></li>
+                <li><a href="#contact" class="nav-item" data-i18n="nav.contact">Aloqa</a></li>
+            </ul>
+            
+            <div class="nav-bottom">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uz">UZ</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <div class="socials">
+                    <a href="#" class="magnetic">Ig</a>
+                    <a href="#" class="magnetic">Tg</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Pages Container -->
+        <main class="main-content">
+            
+            <section id="home" class="page active">
+                <div class="page-wrapper">
+                    <h1 class="split-text" data-i18n="home.title">Raqamli Dizayn va AI Mutaxassisi</h1>
+                    <p class="subtitle" data-i18n="home.subtitle">Men sun'iy intellekt, marketing va zamonaviy veb texnologiyalari orqali biznesingizni yangi bosqichga olib chiqaman.</p>
+                    <a href="#about" class="btn magnetic nav-link" data-i18n="home.cta">Batafsil ma'lumot</a>
+                </div>
+            </section>
+
+            <section id="about" class="page">
+                <div class="page-wrapper">
+                    <h2 class="split-text" data-i18n="nav.about">Haqimda</h2>
+                    <div class="content-block glass">
+                        <p data-i18n="about.p1">Men Iqtisodiyot Universitetida Bank ishi yo'nalishida tahsil olaman, lekin mening chinakam ishtiyoqim texnologiyalar, AI va dizayn olamidadir.</p>
+                        <p data-i18n="about.p2">Yillar davomida men turli xil asboblarni (ChatGPT, Midjourney, Meta/Google Ads) mukammal o'zlashtirdim va ko'plab muvaffaqiyatli loyihalarni amalga oshirdim.</p>
+                        <div class="stats-grid">
+                            <div><h3 class="split-text">15+</h3><span data-i18n="about.stat1">Ko'nikmalar</span></div>
+                            <div><h3 class="split-text">50+</h3><span data-i18n="about.stat2">Loyihalar</span></div>
+                            <div><h3 class="split-text">3+</h3><span data-i18n="about.stat3">Yil Tajriba</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services" class="page">
+                <div class="page-wrapper">
+                    <h2 class="split-text" data-i18n="nav.services">Xizmatlar</h2>
+                    <div class="services-list">
+                        <div class="service-item glass magnetic-card">
+                            <h3>AI Master</h3>
+                            <p data-i18n="services.ai">Sun'iy intellekt orqali jarayonlarni avtomatlashtirish.</p>
+                        </div>
+                        <div class="service-item glass magnetic-card">
+                            <h3>SMM & Marketing</h3>
+                            <p data-i18n="services.smm">Instagram SMM va marketing strategiyalari.</p>
+                        </div>
+                        <div class="service-item glass magnetic-card">
+                            <h3>Target Reklama</h3>
+                            <p data-i18n="services.ads">Meta, Google, Yandex va Telegram reklamalari.</p>
+                        </div>
+                        <div class="service-item glass magnetic-card">
+                            <h3>Web & App Dev</h3>
+                            <p data-i18n="services.web">Zamonaviy va qulay veb-saytlar yaratish.</p>
+                        </div>
+                        <div class="service-item glass magnetic-card">
+                            <h3>Video Montaj</h3>
+                            <p data-i18n="services.video">Premiere Pro va AI orqali trenddagi video kontent.</p>
+                        </div>
+                        <div class="service-item glass magnetic-card">
+                            <h3>Zapusk (Launch)</h3>
+                            <p data-i18n="services.launch">Yangi mahsulotlarni bozorga olib chiqish.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="works" class="page">
+                <div class="page-wrapper">
+                    <h2 class="split-text" data-i18n="nav.works">Portfolio</h2>
+                    <div class="works-list">
+                        <div class="work-item magnetic-card">
+                            <div class="work-img" style="background: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop') center/cover;"></div>
+                            <div class="work-info glass"><h3 data-i18n="works.w1">Digital Campaign</h3><span data-i18n="works.s1">Marketing</span></div>
+                        </div>
+                        <div class="work-item magnetic-card">
+                            <div class="work-img" style="background: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop') center/cover;"></div>
+                            <div class="work-info glass"><h3 data-i18n="works.w2">AI Platform</h3><span data-i18n="works.s2">Web Dev</span></div>
+                        </div>
+                        <div class="work-item magnetic-card">
+                            <div class="work-img" style="background: url('https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=80&w=2194&auto=format&fit=crop') center/cover;"></div>
+                            <div class="work-info glass"><h3 data-i18n="works.w3">Brand Identity</h3><span data-i18n="works.s3">Design & SMM</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="page">
+                <div class="page-wrapper">
+                    <h2 class="split-text" data-i18n="nav.contact">Aloqa</h2>
+                    <div class="contact-box glass">
+                        <p data-i18n="contact.desc" style="margin-bottom: 2rem;">Yangi loyihalar va hamkorlik uchun ochiqman. Menga xabar qoldiring!</p>
+                        <form class="contact-form">
+                            <input type="text" placeholder="Ismingiz" data-i18n-placeholder="contact.name" required>
+                            <input type="email" placeholder="Emailingiz" data-i18n-placeholder="contact.email" required>
+                            <textarea rows="4" placeholder="Xabaringiz" data-i18n-placeholder="contact.message" required></textarea>
+                            <button type="submit" class="btn magnetic" data-i18n="contact.send">Yuborish</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Libraries -->
+    <!-- Lenis for smooth scroll -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- SplitType -->
+    <script src="https://unpkg.com/split-type"></script>
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/model.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

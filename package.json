@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-omankuloff",
+  "version": "1.0.0",
+  "description": "Creative Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx browser-sync start --server --files \"css/*.css, js/*.js, *.html\" --port 3000"
+  },
+  "author": "Omankuloff",
+  "license": "ISC"
+}

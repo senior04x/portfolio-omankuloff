@@ -1,0 +1,142 @@
+/* 
+ * RESPONSIVE BREAKPOINTS
+ */
+
+@media (max-width: 1400px) {
+    :root {
+        --container-width: 1140px;
+    }
+}
+
+@media (max-width: 1200px) {
+    :root {
+        --container-width: 960px;
+    }
+    
+    .hero-title {
+        font-size: clamp(3rem, 8vw, 7rem);
+    }
+}
+
+@media (max-width: 1024px) {
+    /* Tablet Landscape */
+    :root {
+        --container-width: 100%;
+        --section-pad: 80px 0;
+    }
+    
+    .cursor-dot, .cursor-outline {
+        display: none !important;
+    }
+    
+    body, a, button, input, textarea {
+        cursor: auto !important;
+    }
+    
+    .about-grid {
+        gap: 2rem;
+    }
+    
+    .stats-container {
+        gap: 1.5rem;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Tablet Portrait & Mobile */
+    
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background: var(--bg-primary);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: var(--transition-smooth);
+        z-index: 999;
+    }
+    
+    .nav-links.active {
+        right: 0;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .hamburger.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    
+    .nav-link {
+        font-size: 1.5rem;
+    }
+    
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-visual {
+        height: 400px;
+        order: -1; /* Move image on top */
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .portfolio-carousel {
+        padding-left: 0;
+    }
+    
+    .portfolio-track {
+        flex-direction: column;
+        width: 100%;
+        gap: 2rem;
+    }
+    
+    .portfolio-item {
+        width: 100%;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Small Mobile */
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .timeline-item {
+        padding-left: 2rem;
+    }
+}
