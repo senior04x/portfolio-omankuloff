@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
     container.appendChild(loadingText);
 
     loader.load(
-        'plush doll 3d model.glb',
+        'model.glb',
         function (gltf) {
             const model = gltf.scene;
             loadedModel = model;
